@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://baca82i1rq5v1"]
+
+[ext_resource type="AudioStream" uid="uid://bfv5e1fp3bghe" path="res://GeneralAssets/Suspensful Music.mp3" id="1_fw6bl"]
+
+[node name="Music" type="AudioStreamPlayer2D" unique_id=799814858]
+stream = ExtResource("1_fw6bl")
+volume_db = -34.734
+autoplay = true
+parameters/looping = true

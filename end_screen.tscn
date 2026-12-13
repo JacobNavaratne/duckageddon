@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://dwb68a1m0icy2"]
+
+[ext_resource type="Script" uid="uid://be7b1rmlelasr" path="res://MainMenu/end_screen.gd" id="1_xu7hh"]
+[ext_resource type="Texture2D" uid="uid://crdc1n523xgbc" path="res://Backgrounds/main-bkg.png" id="2_fu7sn"]
+[ext_resource type="FontFile" uid="uid://by14podi4sqta" path="res://GeneralAssets/Apocalypse.ttf" id="3_jix8l"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fu7sn"]
+texture = ExtResource("2_fu7sn")
+modulate_color = Color(0.16120115, 0.330581, 0.16350144, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ht1xr"]
+bg_color = Color(0.6285338, 0.61745226, 0.31271464, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rhts7"]
+bg_color = Color(0.26026425, 0.23752233, 0.12409013, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 1
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06t4h"]
+bg_color = Color(0.54684067, 0.50347203, 0.22502783, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_size = 3
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7awsh"]
+
+[node name="EndScreen" type="Control" unique_id=233924011]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xu7hh")
+
+[node name="Panel" type="Panel" parent="." unique_id=174351049]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fu7sn")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1785904738]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.0
+offset_top = 218.0
+offset_right = 204.0
+offset_bottom = 284.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1730361435]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("3_jix8l")
+theme_override_font_sizes/font_size = 43
+theme_override_styles/normal = SubResource("StyleBoxFlat_ht1xr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rhts7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_06t4h")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_7awsh")
+text = "TRY AGAIN"
+
+[node name="Label" type="Label" parent="." unique_id=2071485385]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -307.0
+offset_top = -11.0
+offset_right = 307.0
+offset_bottom = 165.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_jix8l")
+theme_override_font_sizes/font_size = 74
+text = "YAY! YOU FOUND THE CAT!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="finalseconds" type="Label" parent="." unique_id=394863775]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -307.0
+offset_top = -88.0
+offset_right = 307.0
+offset_bottom = 88.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_jix8l")
+theme_override_font_sizes/font_size = 53
+text = "line
+line
+line
+line
+final line"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_start_pressed"]

@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cbx3f1bf43hed"]
+
+[ext_resource type="Script" uid="uid://3oenqjqwudv0" path="res://DucklingAssets/duckling.gd" id="1_lg8vq"]
+[ext_resource type="Texture2D" uid="uid://cn36pm0ytpx2b" path="res://DucklingAssets/duckling0.png" id="2_r2j56"]
+[ext_resource type="Texture2D" uid="uid://b50qbeqyhu7d7" path="res://DucklingAssets/duckling1.png" id="3_4mu5b"]
+[ext_resource type="Texture2D" uid="uid://cly3ol15gdp7l" path="res://DucklingAssets/duckling2.png" id="4_jb0x1"]
+[ext_resource type="Texture2D" uid="uid://85jrpv6lqj21" path="res://DucklingAssets/duckling3.png" id="5_0aqjh"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ht1xr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_r2j56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4mu5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jb0x1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0aqjh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ht1xr"]
+size = Vector2(38, 36)
+
+[node name="Duckling" type="Node2D" unique_id=1098452260]
+script = ExtResource("1_lg8vq")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1299440778]
+position = Vector2(16.200005, 6.2000046)
+scale = Vector2(0.1, 0.1)
+sprite_frames = SubResource("SpriteFrames_ht1xr")
+frame_progress = 0.02062551
+
+[node name="Area2D" type="Area2D" parent="." unique_id=2706859]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1487835405]
+position = Vector2(-3, 1)
+shape = SubResource("RectangleShape2D_ht1xr")
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]

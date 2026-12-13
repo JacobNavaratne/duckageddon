@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bfv5e1fp3bghe"
+path="res://.godot/imported/Suspensful Music.mp3-efe3d12cdcbe3115be70702aea58cfb9.mp3str"
+
+[deps]
+
+source_file="res://GeneralAssets/Suspensful Music.mp3"
+dest_files=["res://.godot/imported/Suspensful Music.mp3-efe3d12cdcbe3115be70702aea58cfb9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
