@@ -4,7 +4,6 @@
 [ext_resource type="Script" uid="uid://dcmo0txquor3k" path="res://cat.gd" id="1_w46py"]
 [ext_resource type="Texture2D" uid="uid://dt0xohjvw2orn" path="res://CatPlayer/cat_player1.png" id="2_w46py"]
 [ext_resource type="Texture2D" uid="uid://c7do1e7bihk60" path="res://CatPlayer/cat_player2.png" id="3_2u0g4"]
-[ext_resource type="AudioStream" uid="uid://c487w0cfx5pyb" path="res://GeneralAssets/FreeformVapes-Cat Sound.mp3" id="5_2u0g4"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ht1xr"]
 animations = [{
@@ -37,10 +36,5 @@ frame_progress = 0.48983756
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1544455609]
 position = Vector2(4.5, -0.375)
 shape = SubResource("RectangleShape2D_7awsh")
-
-[node name="CatMeow" type="AudioStreamPlayer2D" parent="." unique_id=2008901196]
-stream = ExtResource("5_2u0g4")
-volume_db = 2.677
-pitch_scale = 1.15
 
 [connection signal="input_event" from="." to="." method="_on_input_event"]

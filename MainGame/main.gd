@@ -2,6 +2,7 @@ extends Node2D
 
 var level = 1
 var seconds = 0
+var level_transitioning = false
 
 @onready var seconds_label = $CanvasLayer/SecondsLabel
 @onready var level_label = $CanvasLayer/LevelLabel
@@ -24,6 +25,7 @@ func duck_amount_check(level):
 		return (randf_range(25,40)) + (round(pow(1.95, level)))
 
 func start_lvl():
+	level_transitioning = false
 	update_level_label()
 	for i in range(duck_amount_check(level)):
 		var duck = preload("res://DucklingAssets/duckling.tscn")
@@ -67,5 +69,8 @@ func _on_duck_clicked():
 	update_seconds()
 
 func _on_cat_found():
-	await get_tree().create_timer(1.15).timeout
+	if level_transitioning: 
+		return 
+	level_transitioning = true
+	$CatMeow.play()
 	level_end()

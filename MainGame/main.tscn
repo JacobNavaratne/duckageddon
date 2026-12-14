@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://vbstl44w2sld" path="res://MainGame/main.gd" id="1_qccj5"]
 [ext_resource type="Texture2D" uid="uid://d6qldyd1nnft" path="res://Backgrounds/game-bkg.png" id="2_reaxc"]
 [ext_resource type="FontFile" uid="uid://by14podi4sqta" path="res://GeneralAssets/Apocalypse.ttf" id="3_reaxc"]
+[ext_resource type="AudioStream" uid="uid://c487w0cfx5pyb" path="res://GeneralAssets/FreeformVapes-Cat Sound.mp3" id="4_5a7p7"]
 
 [node name="Main" type="Node2D" unique_id=1528043898]
 script = ExtResource("1_qccj5")
@@ -32,3 +33,8 @@ theme_override_fonts/font = ExtResource("3_reaxc")
 theme_override_font_sizes/font_size = 37
 text = "Level ??"
 horizontal_alignment = 2
+
+[node name="CatMeow" type="AudioStreamPlayer2D" parent="." unique_id=1282803790]
+stream = ExtResource("4_5a7p7")
+volume_db = 2.677
+pitch_scale = 1.15
